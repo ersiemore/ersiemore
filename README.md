@@ -1,6 +1,8 @@
-# Python projects
+# Python development · Games and testing
 
-Games, desktop applications and automated tests. In Matrix: Bug Hunt, debugging is part of the gameplay.
+I build 2D games with Pygame and desktop tools with Tkinter and SQLite. I use automated tests to check boundary cases and catch regressions when I change the code.
+
+Two projects show how I approach testing. In [Python testing and refactoring](https://github.com/ersiemore/REFACTORING), tests check a course registration service. In [Matrix: Bug Hunt](https://github.com/ersiemore/MatrixBugHunt), players use tests to solve a puzzle.
 
 ## [Matrix: Bug Hunt](https://github.com/ersiemore/MatrixBugHunt)
 
@@ -16,3 +18,4 @@ A cat named Matrix is locked out of the studio. To fix the paw scanner, you edit
 | --- | --- |
 | [Python testing and refactoring](https://github.com/ersiemore/REFACTORING) | Unit tests for a course registration service, test-driven development and regression checks for boundary cases. |
 | [ErsieJump](https://github.com/ersiemore/ersiejump) | A Pygame platformer with two worlds, collision detection and enemies that speed up as the score increases. |
+| [Python basics in practice](https://github.com/ersiemore/python-basics-practice) | Six standalone programs for checkout, inventory and transport calculations, with sample inputs and boundary cases. |
